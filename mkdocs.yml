@@ -4,6 +4,7 @@ theme:
     custom_dir: overrides
     features:
         - navigation.tabs
+        - navigation.sections
         - navigation.footer
     icon:
         repo: fontawesome/brands/github
