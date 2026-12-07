@@ -67,7 +67,9 @@ These methods aim to correct sample-to-sample dilution or total-amount differenc
 
 - **PQN (probabilistic quotient normalization)**: estimates a sample-specific dilution factor from the distribution of feature-wise quotients relative to a reference (often a pooled QC or a median sample) and scales the sample accordingly.
 
-> Note: PQN assumes that most metabolites do not change strongly and that the dominant difference is a global dilution/size effect.
+!!! note "Note"
+
+    PQN assumes that most metabolites do not change strongly and that the dominant difference is a global dilution/size effect.
 
 ### Distribution-based (between-sample) normalization
 
@@ -122,7 +124,9 @@ These approaches learn drift patterns from QC injections and correct sample inte
 - **SERRF**: QC-based machine-learning drift correction (random-forest style approaches are commonly used) designed to reduce run-order/batch drift.
 - **svm**: support vector machine-based correction (implementation varies; typically uses QC/run-order information to model drift).
 
-> Note: ML-based correction can be powerful but should be validated carefully (e.g., improvement in pooled-QC RSD without collapsing biological group separation).
+!!! note "Note"
+
+    ML-based correction can be powerful but should be validated carefully (e.g., improvement in pooled-QC RSD without collapsing biological group separation).
 
 ---
 
@@ -163,5 +167,3 @@ Compute metrics primarily on pooled QC injections (or on technical replicates).
 - **Biological group structure**:
 	- Normalization should reduce technical separation (batch/run-order) without collapsing real biological differences.
 	- If groups become indistinguishable *only after* normalization, re-check assumptions and method choice.
-
-

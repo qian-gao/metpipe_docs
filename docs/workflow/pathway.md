@@ -98,7 +98,4 @@ Lipid-focused pathway/context tools vary by database coverage. Common choices in
 	- Group redundant pathways into **themes**.
 	- For each theme/pathway, list the contributing metabolites/features, their direction of change, and confidence.
 
-
 **Reference:** *Metabolites are not genes — avoiding the misuse of pathway analysis in metabolomics* (2025).
-
-

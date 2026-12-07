@@ -49,7 +49,4 @@ Univariate analysis examines each variable (feature, metabolite, or lipid) indep
 	- **Pearson correlation:** Assumes linear relationship and normality.
 	- **Spearman correlation:** Non-parametric; assesses monotonic relationships using ranks.
 - **Partial correlation analysis:**
-  - Measures the association between two variables while controlling for the effect of one or more additional variables (e.g., adjusting for age or sex).
-
-
-
+    - Measures the association between two variables while controlling for the effect of one or more additional variables (e.g., adjusting for age or sex).

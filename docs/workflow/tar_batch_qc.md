@@ -13,6 +13,3 @@ Batch design and QC principles in targeted metabolomics/lipidomics are largely s
 	- More rigorous tracking and reporting of calibration curve parameters, IS response, and quantification accuracy are expected in targeted workflows.
 
 For all other aspects of batch design and QC, refer to the [untargeted QC documentation](untar_qc.md).
-
-
-

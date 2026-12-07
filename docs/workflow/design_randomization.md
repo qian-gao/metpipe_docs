@@ -8,7 +8,7 @@ In practice, randomization is usually applied at multiple stages:
 - **Injection/run order** (sequence on the instrument)
 - **Batch allocation** (if samples must be measured across days, columns, instruments, or methods)
 
-Samples should be randomized during both preparation and acquisition. When necessary, allocate to batches in a way that balances groups across batches. The goal is to ensure that technical variation is **distributed across groups** rather than systematically aligned with them. 
+Samples should be randomized during both preparation and acquisition. When necessary, allocate to batches in a way that balances groups across batches. The goal is to ensure that technical variation is **distributed across groups** rather than systematically aligned with them.
 
 ---
 
@@ -69,9 +69,9 @@ Typical ways to define blocks:
 
 ![Example of block randomization](image/randomization/block_rand.jpeg){ width=400px }
 
-> **Note for repeated measures / paired samples:** 
+!!! note "Note for repeated measures / paired samples"
 
-> If multiple samples originate from the **same subject** (e.g., longitudinal time points, matched tissues, or technical replicates), keep them in the **same block** (and ideally the same analytical batch) whenever possible. This reduces within-subject differences driven by drift across distant parts of the run and preserves the interpretability of paired/within-subject comparisons.
+    If multiple samples originate from the **same subject** (e.g., longitudinal time points, matched tissues, or technical replicates), keep them in the **same block** (and ideally the same analytical batch) whenever possible. This reduces within-subject differences driven by drift across distant parts of the run and preserves the interpretability of paired/within-subject comparisons.
 
 ---
 
@@ -99,4 +99,3 @@ Recommendations:
 References:
 
 1. Burger, Bram, Marc Vaudel, and Harald Barsnes. "Importance of block randomization when designing proteomics experiments." Journal of proteome research 20.1 (2020): 122-128.
-

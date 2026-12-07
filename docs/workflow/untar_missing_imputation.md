@@ -65,10 +65,10 @@ Use methods that respect the idea that missing values are *low*, not â€œaverageâ
 - **HM (half-minimum)**: replace missing with half of the minimum observed value (globally or within feature).
 - **Min/Small constant**: replace with a small constant near the noise floor.
 
-> Notes:
+!!! note "Notes"
 
-> - Prefer using a **feature-wise** small value tied to the observed distribution/noise floor rather than a single global constant.
-> - After substitution, use log transform cautiously: small-value choices can strongly affect fold changes for sparse features.
+    - Prefer using a **feature-wise** small value tied to the observed distribution/noise floor rather than a single global constant.
+    - After substitution, use log transform cautiously: small-value choices can strongly affect fold changes for sparse features.
 
 ### For MAR/MCAR
 These methods use relationships across samples/features.
@@ -77,7 +77,7 @@ These methods use relationships across samples/features.
 - **RF (Random forest)**: imputes using predictive models trained on observed values.
 - **Other multivariate/low-rank approaches** (e.g., PCA-based imputation) when missingness is moderate.
 
-> Notes:
+!!! note "Notes"
 
-> - Avoid complex imputation when missingness is extreme; consider filtering instead.
-> - Evaluate impact on variance: some methods can shrink variance or create overly smooth patterns.
+    - Avoid complex imputation when missingness is extreme; consider filtering instead.
+    - Evaluate impact on variance: some methods can shrink variance or create overly smooth patterns.

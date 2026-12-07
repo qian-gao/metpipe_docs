@@ -33,10 +33,10 @@ Suggested decision order (use the first applicable rule and document it):
 	- lower missingness in study samples
 - If quality is similar, keep the entry with higher **typical signal** in study samples (e.g., higher median/mean intensity).
 
-> Notes:
+!!! note "Notes"
 
-> - Only merge across modes when you are confident two rows represent the **same compound identity**. If identity is uncertain, keep both and mark the mode/adduct explicitly.
-> - If you still work at feature level (m/z–RT) rather than compound level, avoid merging solely by similar m/z/RT across modes; positive/negative adduct chemistry makes that unreliable.
+    - Only merge across modes when you are confident two rows represent the **same compound identity**. If identity is uncertain, keep both and mark the mode/adduct explicitly.
+    - If you still work at feature level (m/z–RT) rather than compound level, avoid merging solely by similar m/z/RT across modes; positive/negative adduct chemistry makes that unreliable.
 
 ### 4) Map compound metadata from the library/annotation table
 
@@ -52,9 +52,3 @@ Attach compound-related metadata to the final output table (ideally Metabolomics
 - Metabolite / lipid class
 
 If multiple library hits exist for the same key (e.g., synonyms or isomers), define a rule to select a primary record (e.g., highest score or curated preferred name) and keep alternative hits in separate columns if needed.
-
-
-
-
-
-

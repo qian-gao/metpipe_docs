@@ -22,7 +22,3 @@ This section introduces the targeted data processing workflow, highlighting the 
 - [Acquisition (MRM/PRM)](tar_acquisition.md): Acquire data using optimized multiple reaction monitoring (MRM) or parallel reaction monitoring (PRM) methods for sensitive and selective detection of target analytes.
 - [Data processing](tar_processing.md): Integrate peaks, normalize using internal standards, apply calibration curves, and calculate absolute concentrations. Perform quality checks at each step.
 - [Acceptance criteria](tar_acceptance.md): Define and apply objective criteria for calibration curve acceptance, QC precision, and sample inclusion/exclusion to ensure data reliability.
-
-
-
-

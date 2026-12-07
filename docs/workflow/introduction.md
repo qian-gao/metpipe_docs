@@ -52,21 +52,3 @@ This section describes recommended **computational best practices** for LC–MS-
 ### Other topics
 
 - [Retention time prediction](untar_rt_prediction.md) -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

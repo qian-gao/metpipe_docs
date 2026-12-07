@@ -20,10 +20,10 @@ Common rules (choose one and keep it consistent):
 	- Example rule: remove if $\text{mean(sample)} \le 3 \times \text{mean(blank)}$.
 - **Blank prevalence**: remove if the feature is present in blanks above a minimum intensity in a large fraction of blank injections.
 
-> Notes:
+!!! note "Notes"
 
-> - Use **process blanks** to catch extraction-derived artifacts; use **solvent blanks** to monitor instrument carryover.
-> - If you observe carryover (features appearing right after high-intensity injections), consider tightening wash conditions in acquisition; filtering alone may not fully fix it.
+    - Use **process blanks** to catch extraction-derived artifacts; use **solvent blanks** to monitor instrument carryover.
+    - If you observe carryover (features appearing right after high-intensity injections), consider tightening wash conditions in acquisition; filtering alone may not fully fix it.
 
 ### 2) QC precision filtering (pooled-QC based)
 
@@ -66,5 +66,3 @@ Goal: remove features in regions known to be unreliable.
 - Optionally remove features outside the chromatographic window where your gradient contains meaningful separation.
 
 Define “early eluting” using an RT cut (minutes) that matches your LC method.
-
-

@@ -42,5 +42,3 @@ Careful selection and documentation of target analytes is the foundation of a ro
 
 - **Sample throughput and batch size:**
 	- Determine the number of samples, QCs, and calibrators per batch for robust data and manageable instrument time.
-
-

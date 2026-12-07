@@ -2,7 +2,7 @@
 
 The only setup needed is to organize the raw data files in a specific folder structure. The pipeline will automatically detect the assay and method from the subfolder name and link the corresponding in-house and public libraries for data processing.
 
-- Folder structure: 
+- Folder structure:
 
 Raw data files needs to be stored in a subfolder named `raw` under the project folder, with the subfolder name indicating the assay and method used for the analysis. The subfolder should contain two folders named 'pos' and 'neg' for positive and negative ionization mode data files, respectively. For orbitrap polarity switch data, the subfolder should contain three folders named 'pos', 'neg', and 'pan' for positive, negative MS/MS data files, and polarity switch MS1 data files, respectively. The folder structure is shown below:
 
@@ -62,7 +62,6 @@ The pipeline current supports the following assays and analyses.
 ## Default library setting
 
 The pipeline will automatically link the in-house MS1/MS2 libraries and public spectral libraries based on the assay detected from the subfolder name. The default library settings are as follows:
-
 
 | Assay | Analysis | istd_lib_pos | istd_lib_neg | spectral_lib | mzmine_params |
 |------------|------------|------------|------------|------------|------------|

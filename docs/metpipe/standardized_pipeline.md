@@ -30,7 +30,9 @@ This step:
 - extracts the sample types (e.g. BL, PO, NIST) and run sequence from the file names
 - writes `config.yml` to the result folder, here `E:\Projects\MP001\peaktable\PL_LIPS_PASEF`
 
-> **Important:** use your own MZmine user file with `--mzmine-user`. See [Parameters](parameters.md#preprocessing-in-mzmine).
+!!! warning "Important"
+
+    Use your own MZmine user file with `--mzmine-user`. See [Parameters](parameters.md#preprocessing-in-mzmine).
 
 ## Step 2: Check `config.yml`
 

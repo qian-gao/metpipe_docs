@@ -28,13 +28,14 @@ Parameters marked *auto* are filled in by `prep_yaml` from your data or the meth
 | `mzmine_memory` | MZmine memory setting | `-memory none` |
 | `mzmine_user` | MZmine user credential file (`.mzuser`) | *auto*, from `parameters/` in the workflow folder |
 
-> **Important: use your own MZmine user file.**
-> The default `mzmine_user` points to a shared credential file in the workflow folder. Change it to your own `.mzuser` file. You can either:
->
-> - pass it when preparing the workflow with `--mzmine-user "/mnt/e/path/to/your_name.mzuser"`, or
-> - edit `mzmine_user` in the generated `config.yml` before running the workflow.
->
-> As with other paths, the path inside the Docker container must start with `/mnt/` and use forward slashes.
+!!! warning "Important: use your own MZmine user file"
+
+    The default `mzmine_user` points to a shared credential file in the workflow folder. Change it to your own `.mzuser` file. You can either:
+
+    - pass it when preparing the workflow with `--mzmine-user "/mnt/e/path/to/your_name.mzuser"`, or
+    - edit `mzmine_user` in the generated `config.yml` before running the workflow.
+
+    As with other paths, the path inside the Docker container must start with `/mnt/` and use forward slashes.
 
 The detailed MZmine settings are stored in the `mzmine_parameters_pos/neg.mzbatch` files in the result folder, not in `config.yml`. To change them, see *Re-run workflow* in [Modules](modules.md).
 

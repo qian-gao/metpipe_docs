@@ -72,5 +72,3 @@ Machine learning approaches can be used for classification, regression, and feat
 - **Elastic Net regression:**
 	- Regularized regression combining L1 (lasso) and L2 (ridge) penalties.
 	- Useful for feature selection and handling correlated predictors.
-
-

@@ -10,7 +10,6 @@ Before we dive into specific approaches, it’s important to establish a common 
 
 ![](image/identification/identification_level.jpeg)
 
-
 This 5-level scheme communicates **how strongly the experimental evidence supports an assignment**. Levels **1–2** aim at **one exact structure** (with different types of support), while Levels **3–5** reflect decreasing structural specificity (from **candidate set**, to **formula**, to **mass of interest**).
 
 ### Level 1 — Confirmed structure
@@ -24,18 +23,18 @@ This 5-level scheme communicates **how strongly the experimental evidence suppor
 
 Evidence strongly supports **one exact structure**, but confirmation with a measured standard is missing. Two common routes:
 
-**Level 2a — Library (spectrum/library match)**
-
+#### Level 2a — Library (spectrum/library match)
 - Identification is based on an **unambiguous spectrum–structure match** to literature or spectral libraries.
 - **Caution:** comparisons across different acquisition conditions can be misleading. Parameters such as **instrument type/resolution, collision energy, ionization mode, and MS level** should be considered, and **decision criteria** (scores/thresholds) should be reported.
 - **Desirable add-on evidence:** retention behavior. This is well established via **retention indices in GC–MS**, but is less standardized for LC–MS (so RT evidence is often less portable across labs).
 
-**Level 2b — Diagnostic (diagnostic evidence, no library/standard)**
-
+#### Level 2b — Diagnostic (diagnostic evidence, no library/standard)
 - Used when **no alternative structure fits the experimental evidence**, even though no standard or library match exists.
 - Evidence can include **diagnostic MS/MS fragments/neutral losses**, characteristic **ionization/adduct behavior**, information about the **parent compound**, and the **experimental context** (e.g., expected transformation pathways).
 
-> For practical reporting, it is often sufficient to report **“Level 2: probable structure”**, even if you internally distinguish 2a vs 2b.
+!!! note
+
+    For practical reporting, it is often sufficient to report **“Level 2: probable structure”**, even if you internally distinguish 2a vs 2b.
 
 ### Level 3 — Tentative candidate(s) (multiple plausible structures)
 
@@ -64,7 +63,6 @@ A feature is defined by **exact mass (m/z)** (often with RT), but there is **ins
 
 ## Common identification approaches
 
-
 | Approach | Typical inputs | Confidence level(s) |
 |---|---|---|
 | **Exact mass / formula search** | precursor $m/z$, adduct assumptions | **Level 4** (if formula is unequivocal); otherwise **Level 5** |
@@ -78,16 +76,16 @@ A feature is defined by **exact mass (m/z)** (often with RT), but there is **ins
 
 - **Network-based approaches**: tools like molecular networking can group related features based on MS/MS similarity, which can help propagate annotations and increase confidence in identifications within a network of related compounds. However, the confidence in individual identifications still depends on the quality of the underlying evidence for each feature.
 
-  - **Molecular networking** can be used to group related features based on MS/MS similarity, which can help propagate annotations and increase confidence in identifications within a network of related compounds. However, the confidence in individual identifications still depends on the quality of the underlying evidence for each feature.
-  - **Feature-based molecular networking** can integrate MS1 features with MS/MS spectra to provide a more comprehensive view of the data, which can aid in the identification process by linking features to their corresponding spectra and facilitating the propagation of annotations within related groups of compounds.
-  - **MS2LDA** can identify recurring fragmentation patterns (Mass2Motifs) that may correspond to specific substructures, which can provide additional evidence for structural hypotheses, especially when combined with other approaches.
+    - **Molecular networking** can be used to group related features based on MS/MS similarity, which can help propagate annotations and increase confidence in identifications within a network of related compounds. However, the confidence in individual identifications still depends on the quality of the underlying evidence for each feature.
+    - **Feature-based molecular networking** can integrate MS1 features with MS/MS spectra to provide a more comprehensive view of the data, which can aid in the identification process by linking features to their corresponding spectra and facilitating the propagation of annotations within related groups of compounds.
+    - **MS2LDA** can identify recurring fragmentation patterns (Mass2Motifs) that may correspond to specific substructures, which can provide additional evidence for structural hypotheses, especially when combined with other approaches.
 
 - **In silico fragmentation**: can generate candidate structures based on accurate mass and predict their MS/MS spectra for comparison with experimental data. Confidence depends on the quality of predictions and the uniqueness of matches.
 
-  - **Sirus** can generate candidate structures based on accurate mass and predict their MS/MS spectra for comparison with experimental data. Confidence depends on the quality of predictions and the uniqueness of matches.
-    - **CSI:FingerID** (now part of Sirus) can predict molecular fingerprints from MS/MS spectra and use them to search for candidate structures in databases, which can assist in identification, especially for novel compounds. However, the confidence in these predictions depends on the quality and representativeness of the training data.
-  - **metFrag** can also generate candidate structures based on accurate mass and predict their MS/MS spectra for comparison with experimental data. Confidence depends on the quality of predictions and the uniqueness of matches.
-  
+    - **Sirus** can generate candidate structures based on accurate mass and predict their MS/MS spectra for comparison with experimental data. Confidence depends on the quality of predictions and the uniqueness of matches.
+        - **CSI:FingerID** (now part of Sirus) can predict molecular fingerprints from MS/MS spectra and use them to search for candidate structures in databases, which can assist in identification, especially for novel compounds. However, the confidence in these predictions depends on the quality and representativeness of the training data.
+    - **metFrag** can also generate candidate structures based on accurate mass and predict their MS/MS spectra for comparison with experimental data. Confidence depends on the quality of predictions and the uniqueness of matches.
+
 - **Ion mobility / CCS**: can offer orthogonal evidence based on the shape and size of ions, which can help distinguish isomers. However, CCS databases are still limited, and the technique may not be available in all labs.
 
 - **Orthogonal methods**: techniques such as NMR, IR, or UV–Vis spectroscopy can provide complementary structural information, especially for confirming key features of a proposed structure. These methods are often more resource-intensive but can significantly increase confidence when used alongside MS-based evidence.
@@ -95,8 +93,3 @@ A feature is defined by **exact mass (m/z)** (often with RT), but there is **ins
 - **Isotopic labeling**: can provide evidence for the number of specific atoms (e.g., C, N, S) in a molecule, which can help narrow down candidate structures and increase confidence in identifications.
 
 - **Machine learning models**: can be trained to predict structural features or classes based on MS/MS spectra, which can assist in identification, especially for novel compounds. However, the confidence in these predictions depends on the quality and representativeness of the training data.
-
-
-
-
-

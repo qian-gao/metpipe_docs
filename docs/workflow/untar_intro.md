@@ -21,6 +21,3 @@ The workflow below describes the recommended sequence used in this documentation
 	- [**Missing imputation**](untar_missing_imputation.md): evaluate missingness mechanisms (MNAR/MAR/MCAR), filter where appropriate, then impute with documented assumptions.
 	- [**Normalization**](untar_normalization.md): reduce technical variation (drift/batch) while preserving biological signal; evaluate improvement using QC metrics.
 	- [**Merge peaklist**](untar_merge.md): merge positive/negative mode results (and/or batches) and attach consistent compound metadata for the final analysis-ready table.
-
-
-

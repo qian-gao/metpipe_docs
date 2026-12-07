@@ -4,7 +4,7 @@ QC in metabolomics/lipidomics aims to detect and control **technical variation**
 
 This page summarizes common QC approaches. Use thresholds appropriate for your platform and study design, and always document the rules you apply.
 
---- 
+---
 
 ## Common QC sample types
 
@@ -60,6 +60,7 @@ If you run pooled-QC dilutions:
 
 ### Inspection of outliers
 Outliers can arise from sample preparation issues, instrument problems, or true biological extremes. Here we focus on technical outliers that may need to be excluded or reanalyzed.
+
 - Samples located outside the 95% Hotelling T² ellipse in the PCA scores plot.
 - IS intensity outside a robust range (e.g., median ± 3×MAD)
 - Unusually high/low total IS signal (sum/median across IS)
@@ -85,12 +86,3 @@ To monitor sample integrity, track a panel of pre-analytical marker metabolites 
 - Flag features with technical variation exceeding the biological inter-individual variability.
 
 ![](image/qc/overall_qc.png)
-
-
-
-
-
-
-
-
-

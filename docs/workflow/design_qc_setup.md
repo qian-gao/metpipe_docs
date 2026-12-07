@@ -46,11 +46,3 @@ For multi-day or multi-batch studies, ensure that each batch contains:
 
 ## Scope note
 The QC principles above apply to both **untargeted** and **targeted** LC–MS workflows. Untargeted pipelines often rely more heavily on pooled-QC-driven diagnostics and feature filtering, while targeted assays may emphasize calibration/QC levels and acceptance criteria defined by the assay SOP.
-
-
-
-
-
-
-
-

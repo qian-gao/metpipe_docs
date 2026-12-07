@@ -70,4 +70,3 @@ Internal standards are compounds added at a constant amount to all samples, cali
 	- Plot IS response across the batch to visualize trends or outliers.
 
 **Practical tip:** Consistent IS response across samples is a strong indicator of technical stability. Sudden changes may signal problems that require investigation.
-

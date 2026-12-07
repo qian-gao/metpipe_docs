@@ -55,7 +55,9 @@ Check `split_batches.html` in the result folder. It shows the number of overlapp
 
 Each `config_b<i>.yml` is a copy of the main `config.yml` that contains only that batch's samples. Check it, and edit it if needed, before preprocessing that batch.
 
-> **Samples measured in only one mode:** if some samples exist only in positive mode or only in negative mode, `split_batches` puts them in an **extra batch** (e.g. `_b5` when there are 4 assigned batches). In that case, set `n_batches` in `config.yml` to include the extra batch before merging.
+!!! note "Samples measured in only one mode"
+
+    If some samples exist only in positive mode or only in negative mode, `split_batches` puts them in an **extra batch** (e.g. `_b5` when there are 4 assigned batches). In that case, set `n_batches` in `config.yml` to include the extra batch before merging.
 
 ## Step 4: Process each batch
 
@@ -114,5 +116,3 @@ docker run -it `
 ```
 
 This runs internal standard QC → post-processing → evaluation (→ lipidomics extra processing) on the merged peaktable. Check the results as in [Step 4 of the standardized workflow](standardized_pipeline.md#step-4-check-the-results).
-
-

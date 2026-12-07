@@ -12,7 +12,7 @@ This documentation describes recommended computational practices for metabolomic
 - **Preprocessing** (e.g., feature detection, filtering, missingness handling, normalization)
 - **Quality control (QC)** and diagnostic reporting  
 - **Post-processing** (e.g., feature cleaning, imputation, normalization)  
-- **Data evaluation** (e.g., QC metrics, batch effects, drift) 
+- **Data evaluation** (e.g., QC metrics, batch effects, drift)
 
 The goal is to support **transparent and reproducible** analyses across studies.
 
@@ -24,7 +24,7 @@ The goal is to support **transparent and reproducible** analyses across studies.
 
 - Consistent handling of **sample metadata** and analytical batches  
 - Built-in **QC** and summary reporting  
-- Standardized outputs that are easy to use in downstream statistical workflows  
+- Standardized outputs that are easy to use in downstream statistical workflows
 
 ---
 
@@ -34,6 +34,6 @@ The goal is to support **transparent and reproducible** analyses across studies.
 
 - Run common processing steps without writing code  
 - Explore QC metrics and data structure  
-- Generate plots and export processed datasets  
+- Generate plots and export processed datasets
 
 Use the package for scripted, reproducible pipelines; use the app for interactive inspection of results.
