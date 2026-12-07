@@ -1,17 +1,40 @@
-# Standardized workflow
+# Setup for workflow
 
-The only input needed is the subfolder name where the raw/mzML data is stored (e.g. PL_LIPS_PASEF). The subfolder naming and data file naming should follow the standard naming convention as shown in the figure below. The pipeline will automatically detect the assay and method from the subfolder name and link the corresponding in-house and public libraries for data processing.
+The only setup needed is to organize the raw data files in a specific folder structure. The pipeline will automatically detect the assay and method from the subfolder name and link the corresponding in-house and public libraries for data processing.
 
--   Subfolder naming: Matrix_Assay_Analysis
--   Data file naming: Project ID_Assay Method Polarity_Date_Run Seq_Sample Name_Extraction Replicate_Technical Replicate, e.g. MP000_LIPSPASEFp_09092025_004_BL_1_1.
+- Folder structure: 
 
-------------------------------------------------------------------------
+Raw data files needs to be stored in a subfolder named `raw` under the project folder, with the subfolder name indicating the assay and method used for the analysis. The subfolder should contain two folders named 'pos' and 'neg' for positive and negative ionization mode data files, respectively. For orbitrap polarity switch data, the subfolder should contain three folders named 'pos', 'neg', and 'pan' for positive, negative MS/MS data files, and polarity switch MS1 data files, respectively. The folder structure is shown below:
 
-## Supported assays and methods
+```yaml
+- Project_name
+  - raw
+    - Matrix_Assay_Analysis
+      - pos
+      - neg
+```
 
-The pipeline current supports the following assays and analysis.
+- Subfolder naming: Matrix_Assay_Analysis
 
-### Assays
+To use standardized pipeline where metadata is extracted from the sample naming, the sample naming should follow the format:
+
+- Data file naming: Project ID_Assay Method Polarity_Date_Run Seq_Sample Name_Extraction Replicate_Technical Replicate, e.g. MP000_LIPSPASEFp_09092025_004_BL_1_1.
+
+Examples for 'Assay Method Polarity' part in the standardized sample naming:
+
+```yaml
+_LIPSPASEFp_: Lipidomics short method with PASEF in positive mode
+_RPDDAp_: Reverse phase metabolomics with DDA in positive mode
+_RPMS1n_: Reverse phase metabolomics with MS1 in negative mode
+```
+
+---
+
+## Supported assays and analyses
+
+The pipeline current supports the following assays and analyses.
+
+### Assay
 
 | Abbreviation | Assay                        |
 |--------------|------------------------------|
@@ -34,13 +57,12 @@ The pipeline current supports the following assays and analysis.
 
 \* Currently FDDA files need to be converted to mzML format before processing.
 
-------------------------------------------------------------------------
+---
 
 ## Default library setting
 
 The pipeline will automatically link the in-house MS1/MS2 libraries and public spectral libraries based on the assay detected from the subfolder name. The default library settings are as follows:
 
-### Data processing pipelines
 
 | Assay | Analysis | istd_lib_pos | istd_lib_neg | spectral_lib | mzmine_params |
 |------------|------------|------------|------------|------------|------------|
@@ -59,21 +81,31 @@ The pipeline will automatically link the in-house MS1/MS2 libraries and public s
 | RP | OMS1 | MP_library_mzmine_RP_pos_orbitrap_20260410.csv | MP_library_mzmine_RP_neg_orbitrap_20260410.csv |  | metabolomics_untargeted_orbitrap_ms1.mzbatch |
 | RP | OPSFDDA | MP_library_mzmine_RP_pos_orbitrap_20260410.csv | MP_library_mzmine_RP_neg_orbitrap_20260410.csv | M_RP.HSS_AK_Exploris240_20260619.msp<br>MoNA-export-All_LC-MS-MS_Orbitrap.msp<br>MSMS-Public_experimentspectra-VS19.msp | metabolomics_untargeted_orbitrap_dda.mzbatch |
 
-------------------------------------------------------------------------
+---
 
-## Example for plasma lipidomics analysis with short PASEF method
+## Examples
 
-### Folder structure
+### PL_LIPS_PASEF (plasma lipidomics analysis with short PASEF method)
 
-``` yaml
-- Projects
-  - MP001
-    - raw
-      - PL_LIPS_PASEF
-        - pos
-        - neg
+```yaml
+- MP001
+  - raw
+    - PL_LIPS_PASEF
+      - pos
+      - neg
 ```
 
-The 'PASEF' in the subfolder name indicates the analysis performed. This means in pos/neg folders, all the data files should be PASEF data files.
+Positive and negative data files should be placed in the pos/neg folders, all the data files should be PASEF data files.
 
-------------------------------------------------------------------------
+### PL_RP_OPSFDDA (plasma reverse phase metabolomics analysis with orbitrap polarity switch method)
+
+``` yaml
+- MP001
+  - raw
+    - PL_RP_OPSFDDA
+      - pos
+      - neg
+      - pan
+```
+
+Positive and negative MS/MS data files should be placed in the pos/neg folders, and polarity switch MS1 data files should be placed in the pan folder.

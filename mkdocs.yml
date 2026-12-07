@@ -51,9 +51,15 @@ nav:
     #   - Retention time prediction: workflow/untar_rt_prediction.md
 
   - metpipe:
-    - metpipe/introduction.md 
+    - Introduction: metpipe/introduction.md
     - Setup: metpipe/setup.md
-    - Untargeted processing pipeline: metpipe/pipeline.md
+    - Modules: metpipe/modules.md
+    - Parameters: metpipe/parameters.md
+    - Standardized workflow: metpipe/standardized_pipeline.md
+    - Non-standardized workflow: metpipe/non_standardized_pipeline.md
+    - Batch processing workflow: metpipe/batch_processing_pipeline.md
+
+
     - Workflow description:
       - Untargeted lipidomics/metabolomics: metpipe/untar_description.md
 
