@@ -55,7 +55,7 @@ The pipeline current supports the following assays and analyses.
 | OMS1 | Orbitrap | Full scan for all samples |
 | OPSFDDA | Orbitrap with polarity switch | Full scan for all samples + DDA for pools |
 
-\* Currently FDDA files need to be converted to mzML format before processing.
+\* For Bruker MS1 and DDA data, check that MZmine 4.9.14 reads the recalibrated m/z values when it imports the files. If it doesn't, you can get large mass errors. In that case, convert the files to mzML before processing.
 
 ---
 
