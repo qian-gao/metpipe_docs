@@ -1,0 +1,37 @@
+/* Brand colours (used by the "custom" palette in mkdocs.yml) */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color:        #2C3E50;
+  --md-primary-fg-color--light: #ECB7B7;
+  --md-primary-fg-color--dark:  #90030C;
+  --md-accent-fg-color:         #90030C;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #2C3E50;
+  --md-accent-fg-color:         #ECB7B7;
+}
+
+/* Centre figures and keep them inside the content column */
+.md-typeset p > img,
+.md-typeset li > img {
+  display: block;
+  margin: 1rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Let wide tables use the full content width */
+.md-typeset__table {
+  width: 100%;
+}
+
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+/* Long docker commands: wrap less, scroll horizontally */
+.md-typeset pre > code {
+  white-space: pre;
+}
